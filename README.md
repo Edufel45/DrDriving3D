@@ -208,7 +208,25 @@
 
 | \*\*GIMP\*\* | Texture Creation | FREE |
 
+📞 Contact
+Edufel45
 
+GitHub: @Edufel45
+
+Email: kingetichfelix281@gmail.com
+
+Project: https://github.com/Edufel45/DrDriving3D
+
+🙏 Acknowledgments
+Unity Technologies - Amazing game engine
+
+Dr. Driving - Original inspiration
+
+Unity Netcode Team - Free multiplayer framework
+
+Open Source Community - Countless resources
+
+<p align="center"> <b>⭐ Star this repo if you find it useful! ⭐</b> </p><p align="center"> <sub>Built with ❤️ by Edufel45 | © 2026 All rights reserved</sub> </p> ```
 
 > \*\*Total Infrastructure Cost: $0.00\*\* 🎉
 
